@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f9fafb;
+  color: #222;
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #4CAF50, #2e7d32);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.scroll-down {
+  display: inline-block;
+  padding: 12px 20px;
+  background: white;
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.scroll-down:hover {
+  background: #d7ffd9;
+}
+
+/* Info Section */
+.info {
+  background: white;
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h2, h3 {
+  color: #2e7d32;
+}
+
+ul {
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+/* Form Section */
+.form-section {
+  background: linear-gradient(135deg, #a5d6a7, #81c784);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.form-container {
+  background: white;
+  padding: 40px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+input[type="text"], input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #256428;
+}
+
+/* Results Page */
+.results {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.uploaded-img {
+  width: 180px;
+  border-radius: 50%;
+  margin: 20px 0;
+}
+
+.highlight {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.no-results {
+  color: #777;
+  font-style: italic;
+}

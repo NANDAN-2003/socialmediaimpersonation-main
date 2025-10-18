@@ -1,0 +1,92 @@
+/* style2.css */
+
+/* Reset some defaults */
+body, h1, h2, p, a {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    color: #222;
+}
+
+/* Page background and layout */
+body {
+    background: #f7f9fc;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.4rem;
+    margin: 20px 0 10px;
+    color: #34495e;
+}
+
+/* Uploaded Image */
+img {
+    border-radius: 8px;
+    margin: 10px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Results container */
+div {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Profile card */
+div > div {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div > div:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* Links */
+a {
+    color: #2980b9;
+    text-decoration: none;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Text inside cards */
+p {
+    margin: 8px 0;
+}
+
+/* Match result highlighting */
+b {
+    color: #2c3e50;
+}
+
+p b + span,
+p b {
+    font-weight: 600;
+}
+
+/* Special coloring for match results */
+p:has(b:contains("Face Match")) {
+    font-size: 1rem;
+}
+

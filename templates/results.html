@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style2.css') }}">
+    <title>Search Results</title>
+</head>
+<body>
+    <h1>Results for {{ name }}</h1>
+
+    <h2>Uploaded Image:</h2>
+    <img src="{{ image_path }}" alt="Uploaded Image" width="200"><br><br>
+    
+    <h2>Found Profiles:</h2>
+    {% if scraped_results %}
+        <div>
+            {% for result in scraped_results %}
+                <div style="margin-bottom: 20px; border: 1px solid #ccc; padding: 10px;">
+                    <p><a href="{{ result.link }}" target="_blank">{{ result.link }}</a></p>
+                    
+                    {% if result.scraped_image_b64 %}
+                        <img src="data:image/jpeg;base64,{{ result.scraped_image_b64 }}" 
+                             alt="Scraped Profile Picture" width="150"><br>
+                    {% endif %}
+                    
+                    {% if result.is_match is not none %}
+                        <p><b>Face Match:</b> {{ result.is_match }}</p>
+                        <p><b>Similarity Score:</b> {{ result.similarity_score|round(3) }}</p>
+                    {% else %}
+                        <p><b>Face Match:</b> No face detected</p>
+                    {% endif %}
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p>No social media profiles found.</p>
+    {% endif %}
+</body>
+</html>

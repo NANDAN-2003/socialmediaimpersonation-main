@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impersonation Detector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>🔍 Social Media Impersonation Detection</h1>
+      <p>Protect your identity in the digital world</p>
+      <a href="#info" class="scroll-down">Learn More ↓</a>
+    </div>
+  </section>
+
+  <!-- Info Section -->
+  <section id="info" class="info">
+    <div class="container">
+      <h2>What is Social Media Impersonation?</h2>
+      <p>
+        Social media impersonation occurs when someone creates a fake account using another person’s name, photos, or personal information to deceive others.
+      </p>
+
+      <h3>How It Affects People</h3>
+      <ul>
+        <li><strong>Emotional Harm:</strong> Victims may experience stress, anxiety, and reputational damage.</li>
+        <li><strong>Financial Loss:</strong> Impersonators often run scams or solicit money from followers.</li>
+        <li><strong>Privacy Breach:</strong> Personal images and details can be misused.</li>
+        <li><strong>Trust Erosion:</strong> Fake accounts can damage trust between people and brands.</li>
+      </ul>
+
+      <h3>How Our Website Helps</h3>
+      <ul>
+        <li><strong>Profile Scanning:</strong> Compares usernames, photos, and bio details to detect copycats.</li>
+        <li><strong>Alert System:</strong> Notifies you when a potential impersonator is found.</li>
+        <li><strong>Action Guidance:</strong> Provides steps to report and remove fake accounts quickly.</li>
+      </ul>
+
+      <h3>How We Detect Impersonation</h3>
+      <p>
+        Our system scans the internet using advanced algorithms to look for accounts that use the same name, profile picture, or similar bio as yours.
+      </p>
+    </div>
+  </section>
+
+  <!-- Upload Form Section -->
+  <section class="form-section">
+    <div class="form-container">
+      <h2>Check for Impersonation</h2>
+      <p>Upload your profile image and name to check for possible impersonators online.</p>
+      <form method="POST" enctype="multipart/form-data">
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <input type="file" name="image" accept="image/*" required>
+        <button type="submit">Scan Now</button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>
